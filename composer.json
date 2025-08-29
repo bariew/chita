@@ -1,0 +1,23 @@
+{
+    "name": "bariew/chita",
+    "description": "chita API",
+    "type": "api",
+    "keywords": ["API","client","chita"],
+    "license": "BSD-3-Clause",
+    "authors": [
+        {
+            "name": "Bariev Pavel",
+            "email": "bariew@yandex.ru"
+        }
+    ],
+    "require": {
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "*",
+        "ext-simplexml": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "bariew\\chita\\": ""
+        }
+    }  
+}
